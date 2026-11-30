@@ -37,4 +37,27 @@ console.log(funkyMath(20, 20, 20));
 console.log(funkyMath(8, 2, 4, 6));
 
 let numbers = [1, 2, 6, 33, 44, 45]
-for ()
+let oddNumbers = []
+
+for (let i = numbers.length - 1; i >= 0; i--){
+  if (numbers[i] % 2 !== 0){
+    oddNumbers.push(numbers[i]);
+    numbers.splice(i, 1);
+  }
+}
+console.log(numbers);
+console.log(oddNumbers);
+
+let me = {
+  firstName: "Viveen-lee",
+  lastName: "Jantjies",
+  age: 21,
+  favouriteColour: "pink",
+  dreamCar: "Toyota Corolla Sedan"
+}
+
+me.favouriteFood = "Butter chicken curry";
+
+delete me.age;
+
+console.log(me);
